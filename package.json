@@ -1,0 +1,17 @@
+{
+  "name": "yaani-mail",
+  "productName": "Yaani Mail",
+  "appId": "com.github.gcn.yaani-mail",
+  "version": "1.0.0",
+  "description": "Zorin OS için Entegre Yaani Mail Uygulaması",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . yaani-mail --platform=linux --arch=x64 --out=dist --icon=assets/icon.png"
+  },
+  "author": "GCN",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.3.3"
+  }
+}

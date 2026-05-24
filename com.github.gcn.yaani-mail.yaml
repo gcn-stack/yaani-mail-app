@@ -1,0 +1,32 @@
+app-id: com.github.gcn.yaani-mail
+runtime: org.freedesktop.Platform
+runtime-version: '23.08'
+sdk: org.freedesktop.Sdk
+base: org.electronjs.Electron2.BaseApp
+base-version: '28'
+command: yaani-mail
+separate-locales: false
+finish-args:
+  - --share=ipc
+  - --socket=x11
+  - --socket=wayland
+  - --share=network
+  - --device=dri
+  - --socket=pulseaudio
+  - --talk-name=org.freedesktop.Notifications
+  - --filesystem=xdg-config/autostart:create
+  - --metadata=X-DConf=comm-redline
+
+modules:
+  - name: yaani-mail
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 yaani-mail.sh /app/bin/yaani-mail
+      - cp -r . /app/share/yaani-mail
+    sources:
+      - type: dir
+        path: .
+      - type: script
+        dest-filename: yaani-mail.sh
+        commands:
+          - exec zsh -c "export PATH=/usr/bin:/app/bin && electron /app/share/yaani-mail/main.js"

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.github.gcn.yaani-mail</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Yaani Mail</name>
+  <summary>Zorin OS için Entegre Yaani Mail Uygulaması</summary>
+  <description>
+    <p>
+      Yaani Mail, Zorin OS ve diğer Linux dağıtımları için optimize edilmiş, masaüstü entegrasyonu sunan bir e-posta uygulamasıdır. 
+      Bildirim desteği, sistem tepsisi (tray) ikonu ve sistemle otomatik başlama özelliklerine sahiptir.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.github.gcn.yaani-mail.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Ana Ekran</caption>
+      <image>https://raw.githubusercontent.com/gcn/yaani-mail-app/main/assets/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/gcn/yaani-mail-app</url>
+  <provides>
+    <binary>yaani-mail</binary>
+  </provides>
+</component>

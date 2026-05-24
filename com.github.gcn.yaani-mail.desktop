@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Yaani Mail
+Comment=Zorin OS Entegre Yaani Mail Uygulaması
+Exec=yaani-mail
+Icon=com.github.gcn.yaani-mail
+Terminal=false
+Type=Application
+Categories=Network;Email;
+StartupNotify=true
